@@ -62,7 +62,7 @@ Follow the Commands as given below:
 
 It is really important that you remember this password, since it'll be useful later on. You'll also need the MySQL database development files.
 
-    apt-get install mariadb-client
+    sudo apt-get install mariadb-client
 
 Now, edit the MariaDB configuration file.
 
