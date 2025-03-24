@@ -37,7 +37,7 @@ Enter Username and Password for your Ubuntu Distro.
 
 ### STEP 5 Install git, python, and redis
 
-    sudo apt install git python3 python3-pip python3-venv redis-server
+    sudo apt install git python3 python3-pip python3-venv pipx redis-server
 
 ### STEP 6 Install MariaDB
 
@@ -102,7 +102,8 @@ Finally, install yarn using npm
 
 ### STEP 9 Install Bench CLI
 
-    pip3 install frappe-bench
+    pipx install frappe-bench
+    pipx install honcho
 
 After bench is installed, you may have to close your terminal and open another one. Now run the following command to install node.
 
