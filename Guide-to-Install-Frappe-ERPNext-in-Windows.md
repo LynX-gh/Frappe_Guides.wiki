@@ -32,8 +32,7 @@ Enter Username and Password for your Ubuntu Distro.
 
 ### STEP 4 Update and Upgrade Ubuntu package manager
 
-    sudo apt update
-    sudo apt upgrade
+    sudo apt update -y && sudo apt upgrade -y
 
 ### STEP 5 Install git, python, and redis
 
