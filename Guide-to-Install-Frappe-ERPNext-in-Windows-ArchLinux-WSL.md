@@ -24,7 +24,7 @@ And add this configuration:
     processors=4 # Makes the WSL 2 VM use two virtual processors
     localhostForwarding=true
 
-### STEP 3 Install Arch in WSl
+### STEP 3 Install Arch in WSL
 
     wsl --install -d archlinux
 
@@ -33,7 +33,7 @@ And add this configuration:
     cd ~
     pacman -Syu
 
-### STEP 5 Install sudo, vim
+### STEP 5 Install Sudo, Vim
 
     pacman -Sy sudo, vim
 
@@ -43,12 +43,12 @@ And add this configuration:
     passwd archie
     visudo
 
-### Step 7 Setup locales
+### Step 7 Setup Locales
 
     export LANG=C.UTF-8
     locale-gen
 
-### STEP 8 Install dependencies
+### STEP 8 Install Dependencies
 
     pacman -S mariadb redis python-pip python-pipx git gcc npm nginx openssl nano supervisor cronie which openssl-1.1 pkg-config
 
