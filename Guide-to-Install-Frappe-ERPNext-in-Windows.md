@@ -99,10 +99,11 @@ Finally, install yarn using npm
 
     sudo apt-get install xvfb libfontconfig wkhtmltopdf
 
-### STEP 9 Install Bench CLI
+### STEP 9 Install Bench CLI and Dependencies
 
-    pipx install frappe-bench
-    pipx install honcho
+    pip install --upgrade pip setuptools wheel
+    pipx install frappe-bench honcho
+    pipx ensurepath
 
 After bench is installed, you may have to close your terminal and open another one. Now run the following command to install node.
 

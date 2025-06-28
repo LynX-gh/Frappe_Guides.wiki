@@ -112,7 +112,8 @@ Now, just restart the mysql service and you are good to go.
 
 ### STEP 12 Install Bench CLI
 
-    pipx install frappe-bench honcho
+    pipx install frappe-bench honcho pip setuptools wheel
+    pipx ensurepath
 
 After bench is installed, you may have to close your terminal and open another one. Now run the following command to install node.
 
