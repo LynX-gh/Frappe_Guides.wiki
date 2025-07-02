@@ -35,7 +35,7 @@ And add this configuration:
 
 ### STEP 5 Install Sudo, Vim
 
-    pacman -Sy sudo, vim
+    pacman -Sy sudo vim
 
 ### STEP 6 Setup a new User and add to /etc/Sudoers
 
